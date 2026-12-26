@@ -32,7 +32,7 @@ The sales numbers shown are demo data.
 |---|---|
 | Interface | React, Vite, Tailwind CSS |
 | Server | C#, .NET 10 API, Entity Framework Core |
-| Data | SQL database in Docker |
+| Data | SQL Server |
 
 The server calculates prices and totals, never the phone.
 
